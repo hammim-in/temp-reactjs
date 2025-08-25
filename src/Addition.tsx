@@ -4,20 +4,26 @@ const Addition = () => {
     const [firstValue, setFirstValue] = useState("");
     const [secondValue, setSecondValue] = useState("");
     const [sum, setSum] = useState(0);
+    const [resultText, setResultText] = useState("");
 
     const handleAddtionFun = () => {
+        setResultText("Sum  : ")
         console.log("Addition is called");
         const x = Number(firstValue);
         const y = Number(secondValue);
         setSum(x + y)
     }
     const handleSubFun = () => {
+        setResultText("Sub  : ")
+
         console.log("handleSubFun is called");
         const x = Number(firstValue);
         const y = Number(secondValue);
         setSum(x - y)
     }
     const handleMulFun = () => {
+        setResultText("Mul  : ")
+
         console.log("handleMulFun is called");
         const x = Number(firstValue);
         const y = Number(secondValue);
@@ -61,7 +67,7 @@ const Addition = () => {
             </button>
 
             <br />
-            <h1>Sub : {sum}</h1>
+            <h1>{resultText} {sum}</h1>
         </form>
         <h1>Addtion ended</h1>
     </div>
